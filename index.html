@@ -5,100 +5,54 @@
 <title>For My Love</title>
 
 <style>
-    body {
-        margin: 0;
-        height: 100vh;
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        background: radial-gradient(circle at top, #2b0000, #000000 80%);
-        font-family: 'Georgia', serif;
-        overflow: hidden;
-    }
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: radial-gradient(circle at top, #2b0000, #000000 80%);
+    font-family: 'Georgia', serif;
+}
 
-    .container {
-        text-align: center;
-        color: #fff;
-        animation: fadeIn 3s ease-in-out forwards;
-        opacity: 0;
-    }
+.container {
+    text-align: center;
+    color: white;
+    animation: fadeIn 3s ease-in-out forwards;
+    opacity: 0;
+}
 
-    @keyframes fadeIn {
-        to { opacity: 1; }
-    }
+@keyframes fadeIn {
+    to { opacity: 1; }
+}
 
-    .rose-frame {
-        padding: 20px;
-        border-radius: 20px;
-        background: rgba(255, 0, 0, 0.08);
-        box-shadow: 0 0 40px rgba(255, 0, 0, 0.4);
-        backdrop-filter: blur(8px);
-        transition: transform 3s ease;
-    }
+img {
+    max-width: 350px;
+    border-radius: 20px;
+    box-shadow: 0 0 40px rgba(255,0,0,0.7);
+}
 
-    .rose-frame:hover {
-        transform: scale(1.05);
-    }
+h1 {
+    margin-top: 25px;
+    font-size: 28px;
+    color: #ffcccc;
+    text-shadow: 0 0 15px red;
+}
 
-    img {
-        max-width: 350px;
-        border-radius: 15px;
-        box-shadow: 0 0 25px rgba(255, 0, 0, 0.6);
-    }
-
-    h1 {
-        margin-top: 30px;
-        font-size: 28px;
-        letter-spacing: 2px;
-        color: #ffcccc;
-        text-shadow: 0 0 15px rgba(255, 0, 0, 0.8);
-    }
-
-    p {
-        font-size: 18px;
-        color: #ffb3b3;
-        margin-top: 10px;
-        letter-spacing: 1px;
-    }
-
-    .heart {
-        position: absolute;
-        color: rgba(255, 0, 0, 0.4);
-        font-size: 20px;
-        animation: float 8s linear infinite;
-    }
-
-    @keyframes float {
-        from {
-            transform: translateY(100vh);
-            opacity: 0;
-        }
-        20% { opacity: 1; }
-        to {
-            transform: translateY(-10vh);
-            opacity: 0;
-        }
-    }
+p {
+    font-size: 18px;
+    color: #ffb3b3;
+}
 </style>
 </head>
 
 <body>
 
 <div class="container">
-    <div class="rose-frame">
-        <img src="https://images.unsplash.com/photo-1548095115-45697e09b5c5?auto=format&fit=crop&w=800&q=80" alt="Red Rose">
-    </div>
-
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Red_rose.jpg/800px-Red_rose.jpg" alt="Red Rose">
     <h1>To The Love Of My Life</h1>
     <p>This rose is beautiful… but not as beautiful as you.</p>
 </div>
-
-<!-- Floating subtle hearts -->
-<div class="heart" style="left:10%; animation-delay:0s;">❤</div>
-<div class="heart" style="left:25%; animation-delay:2s;">❤</div>
-<div class="heart" style="left:50%; animation-delay:4s;">❤</div>
-<div class="heart" style="left:75%; animation-delay:1s;">❤</div>
-<div class="heart" style="left:90%; animation-delay:3s;">❤</div>
 
 </body>
 </html>
